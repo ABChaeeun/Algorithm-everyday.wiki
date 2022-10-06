@@ -1,7 +1,11 @@
 ## chaeeun
 |날짜|문제|분류|출처|난이도|
 |--|--|--|--|--|
-|2022.10.06.목|[[1945] 간단한 소인수분해 ](https://swexpertacademy.com/main/code/problem/problemDetail.do?problemLevel=2&contestProbId=AV5Pl0Q6ANQDFAUq&categoryId=AV5Pl0Q6ANQDFAUq&categoryType=CODE&problemTitle=&orderBy=PASS_RATE&selectCodeLang=PYTHON&select-1=2&pageSize=10&pageIndex=1)|`수학`|SWEA|D2|
+|2022.10.06.목|[[1945] 간단한 소인수분해 ](https://swexpertacademy.com/main/code/problem/problemDetail.do?problemLevel=2&contestProbId=AV5Pl0Q6ANQDFAUq&categoryId=AV5Pl0Q6ANQDFAUq&categoryType=CODE&problemTitle=&orderBy=PASS_RATE&selectCodeLang=PYTHON&select-1=2&pageSize=10&pageIndex=1)|`수학`|SWEA|D1|
+|2022.10.07.금|[[2043] 서랍의 비밀번호 ](https://swexpertacademy.com/main/code/problem/problemDetail.do?problemLevel=1&contestProbId=AV5QJ_8KAx8DFAUq&categoryId=AV5QJ_8KAx8DFAUq&categoryType=CODE&problemTitle=&orderBy=RECOMMEND_COUNT&selectCodeLang=PYTHON&select-1=1&pageSize=10&pageIndex=2)|`모름`|SWEA|D1|
+
+
+
 
 ## hyesu
 
