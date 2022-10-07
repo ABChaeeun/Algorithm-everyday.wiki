@@ -11,6 +11,7 @@
 |날짜|문제|분류|출처|난이도|
 |--|--|--|--|--|
 |2022.10.06.목|[[1764] 듣보잡](https://www.acmicpc.net/problem/1764)|`문자열`|BOJ|Silver4|
+|2022.10.07.금|[[1912] 연속합](https://www.acmicpc.net/problem/1912)|`DP`|BOJ|Silver2|
 
 
 ## minjung
