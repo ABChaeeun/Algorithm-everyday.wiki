@@ -1,4 +1,4 @@
-### 📆 2022.10 `week1`
+### 📆 2022.10. `week1`
 
 |날짜|문제|분류|출처|난이도|확인|
 |--|--|--|--|--|--|
@@ -7,7 +7,7 @@
 |2022.10.08.토|[[2029] 몫과 나머지 출력하기 ](https://swexpertacademy.com/main/code/problem/problemDetail.do?problemLevel=1&contestProbId=AV5QGNvKAtEDFAUq&categoryId=AV5QGNvKAtEDFAUq&categoryType=CODE&problemTitle=&orderBy=RECOMMEND_COUNT&selectCodeLang=PYTHON&select-1=1&pageSize=10&pageIndex=2)|` `|SWEA|D1|✅|
 |2022.10.09.일|[[2027] 대각선 출력하기 ](https://swexpertacademy.com/main/code/problem/problemDetail.do?problemLevel=1&contestProbId=AV5QFuZ6As0DFAUq&categoryId=AV5QFuZ6As0DFAUq&categoryType=CODE&problemTitle=&orderBy=RECOMMEND_COUNT&selectCodeLang=PYTHON&select-1=1&pageSize=10&pageIndex=2)|` `|SWEA|D1|✅|
 
-### 📆 2022.10 `week2`
+### 📆 2022.10. `week2`
 
 |날짜|문제|분류|출처|난이도|확인|
 |--|--|--|--|--|--|
