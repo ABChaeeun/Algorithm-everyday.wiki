@@ -12,3 +12,4 @@
 |날짜|문제|분류|출처|난이도|확인|
 |--|--|--|--|--|--|
 |2022.10.10.월|[[1463] 1로 만들기](https://www.acmicpc.net/problem/1463)|`DP`|BOJ|Silver3|✅|
+|2022.10.11.화|[[11053] 가장 긴 증가하는 부분수열](https://www.acmicpc.net/problem/11053)|`DP`|BOJ|Silver2|✅|
