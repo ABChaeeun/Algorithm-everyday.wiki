@@ -2,16 +2,17 @@
 
 |날짜|문제|분류|출처|난이도|확인|
 |--|--|--|--|--|--|
-|2022.10.06.목|[[1764] 듣보잡](https://www.acmicpc.net/problem/1764)|`문자열`|BOJ|Silver4|✅|
-|2022.10.07.금|[[1912] 연속합](https://www.acmicpc.net/problem/1912)|`DP`|BOJ|Silver2|✅|
-|2022.10.08.토|[[2156] 포도주 시식](https://www.acmicpc.net/problem/2156)|`DP`|BOJ|Silver1|✅|
-|2022.10.09.일|[[9461] 파도반 수열](https://www.acmicpc.net/problem/9461)|`DP`|BOJ|Silver3|✅|
+|2022.10.06.목|[[1764] 듣보잡](https://www.acmicpc.net/problem/1764)|`문자열`|BOJ|실버4|✅|
+|2022.10.07.금|[[1912] 연속합](https://www.acmicpc.net/problem/1912)|`DP`|BOJ|실버2|✅|
+|2022.10.08.토|[[2156] 포도주 시식](https://www.acmicpc.net/problem/2156)|`DP`|BOJ|실버1|✅|
+|2022.10.09.일|[[9461] 파도반 수열](https://www.acmicpc.net/problem/9461)|`DP`|BOJ|실버3|✅|
 
 ### 📆 2022.10. `week2`
 
 |날짜|문제|분류|출처|난이도|확인|
 |--|--|--|--|--|--|
-|2022.10.10.월|[[1463] 1로 만들기](https://www.acmicpc.net/problem/1463)|`DP`|BOJ|Silver3|✅|
-|2022.10.11.화|[[11053] 가장 긴 증가하는 부분수열](https://www.acmicpc.net/problem/11053)|`DP`|BOJ|Silver2|✅|
-||[[11055] 가장 큰 증가 부분 수열](https://www.acmicpc.net/problem/11055)|`DP`|BOJ|Silver2|✅|
-|2022.10.12.수|[[11722] 가장 긴 감소하는 부분 수열](https://www.acmicpc.net/problem/11722)|`DP`|BOJ|Silver2|✅|
+|2022.10.10.월|[[1463] 1로 만들기](https://www.acmicpc.net/problem/1463)|`DP`|BOJ|실버3|✅|
+|2022.10.11.화|[[11053] 가장 긴 증가하는 부분수열](https://www.acmicpc.net/problem/11053)|`DP`|BOJ|실버2|✅|
+||[[11055] 가장 큰 증가 부분 수열](https://www.acmicpc.net/problem/11055)|`DP`|BOJ|실버2|✅|
+|2022.10.12.수|[[11722] 가장 긴 감소하는 부분 수열](https://www.acmicpc.net/problem/11722)|`DP`|BOJ|실버2|✅|
+|2022.10.13.목|[[12865] 평범한 배낭](https://github.com/ABChaeeun/Algorithm-everyday/pull/20)|`DP`|BOJ|골드5|✅|
