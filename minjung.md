@@ -11,3 +11,4 @@
 |--|--|--|--|--|--|
 |2022.10.10.월|[[14888] 연산자 끼워넣기](https://www.acmicpc.net/problem/14888)|`백트래킹,dfs`|BOJ|Silver1|✅|
 |2022.10.12.수|[네트워크](https://school.programmers.co.kr/learn/courses/30/lessons/43162)|`BFS`|Programmers|Level3|✅|
+|2022.10.13.목|[최소직사각형](https://school.programmers.co.kr/learn/courses/30/lessons/86491)|`완전탐색`|Programmers|Level1|✅|
