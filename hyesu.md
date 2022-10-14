@@ -16,3 +16,4 @@
 ||[[11055] 가장 큰 증가 부분 수열](https://www.acmicpc.net/problem/11055)|`DP`|BOJ|실버2|✅|
 |2022.10.12.수|[[11722] 가장 긴 감소하는 부분 수열](https://www.acmicpc.net/problem/11722)|`DP`|BOJ|실버2|✅|
 |2022.10.13.목|[[12865] 평범한 배낭](https://github.com/ABChaeeun/Algorithm-everyday/pull/20)|`DP`|BOJ|골드5|✅|
+|2022.10.14.금|[[1149] RGB거리](https://github.com/ABChaeeun/Algorithm-everyday/pull/24)|`DP`|BOJ|실버1|✅|
