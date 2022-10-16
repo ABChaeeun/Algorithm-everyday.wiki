@@ -24,4 +24,5 @@
 |날짜|문제|출처|난이도|확인|비고|
 |--|--|--|--|--|--|
 |2022.10.17.월|[[2005] 파스칼의 삼각형 ](https://swexpertacademy.com/main/code/problem/problemDetail.do?problemLevel=2&contestProbId=AV5P0-h6Ak4DFAUq&categoryId=AV5P0-h6Ak4DFAUq&categoryType=CODE&problemTitle=&orderBy=RECOMMEND_COUNT&selectCodeLang=PYTHON&select-1=2&pageSize=10&pageIndex=1)|SWEA|D2|
+
 |2022.10.17.월|[[]  ]()|SWEA|D2|✅||
