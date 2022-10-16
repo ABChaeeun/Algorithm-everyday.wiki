@@ -18,3 +18,4 @@
 |2022.10.13.목|[[12865] 평범한 배낭](https://github.com/ABChaeeun/Algorithm-everyday/pull/20)|`DP`|BOJ|골드5|✅|
 |2022.10.14.금|[[1149] RGB거리](https://github.com/ABChaeeun/Algorithm-everyday/pull/24)|`DP`|BOJ|실버1|✅|
 |2022.10.15.토|[[10844] 쉬운 계단 수](https://github.com/ABChaeeun/Algorithm-everyday/pull/28)|`DP`|BOJ|실버1|✅|
+|2022.10.16.일|[[11057] 오르막수](https://github.com/ABChaeeun/Algorithm-everyday/pull/36)|`DP`|BOJ|실버1|✅|
