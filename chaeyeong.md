@@ -2,6 +2,6 @@
 
 |날짜|문제|분류|출처|난이도|확인|
 |--|--|--|--|--|--|
-|2022.10.17.월|[[14502] 연구소](https://www.acmicpc.net/problem/14502)|`그래프 탐색`|BOJ|Gold4|✅|
-
-내용 바꿔서 여기다가 기록 해주세요 ~ (확인하면 이거 한 줄 지워주십셔)
+|2022.10.13.목|[[11720] 숫자의 합](https://www.acmicpc.net/problem/11720)|`문자열`|BOJ|Bronze4|✅|
+|2022.10.14.금|[[14490] 백대열](https://www.acmicpc.net/problem/14490)|`문자열`|BOJ|Sliver5|✅|
+|2022.10.16.일|[[9935] 문자열 폭발](https://www.acmicpc.net/problem/9935)|`문자열`|BOJ|Gold4|✅|
