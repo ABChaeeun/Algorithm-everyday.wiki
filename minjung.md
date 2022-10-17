@@ -15,3 +15,4 @@
 |2022.10.14.금|[적록색약](https://www.acmicpc.net/problem/10026)|`DFS`|BOJ|Gold5|✅|
 |2022.10.15.토|[나이트의 이동](https://www.acmicpc.net/problem/7562)|`BFS`|BOJ|Silver1|✅|
 |2022.10.16.일|[케빈 베이컨의 6단계 법칙](https://www.acmicpc.net/problem/1389)|`BFS`|BOJ|Silver1|✅|
+|2022.10.17.월|[영역 구하기](https://www.acmicpc.net/problem/2583)|`BFS`|BOJ|Silver1|✅|
