@@ -10,15 +10,15 @@
 |날짜|문제|분류|출처|난이도|확인|
 |--|--|--|--|--|--|
 |2022.10.10.월|[[14888] 연산자 끼워넣기](https://www.acmicpc.net/problem/14888)|`백트래킹,DFS`|BOJ|Silver1|✅|
-|2022.10.12.수|[네트워크](https://school.programmers.co.kr/learn/courses/30/lessons/43162)|`BFS`|Programmers|Level3|✅|
-|2022.10.13.목|[최소직사각형](https://school.programmers.co.kr/learn/courses/30/lessons/86491)|`완전탐색`|Programmers|Level1|✅|
-|2022.10.14.금|[적록색약](https://www.acmicpc.net/problem/10026)|`DFS`|BOJ|Gold5|✅|
-|2022.10.15.토|[나이트의 이동](https://www.acmicpc.net/problem/7562)|`BFS`|BOJ|Silver1|✅|
-|2022.10.16.일|[케빈 베이컨의 6단계 법칙](https://www.acmicpc.net/problem/1389)|`BFS`|BOJ|Silver1|✅|
+|2022.10.12.수|[[43162] 네트워크](https://school.programmers.co.kr/learn/courses/30/lessons/43162)|`BFS`|Programmers|Level3|✅|
+|2022.10.13.목|[[86491] 최소직사각형](https://school.programmers.co.kr/learn/courses/30/lessons/86491)|`완전탐색`|Programmers|Level1|✅|
+|2022.10.14.금|[[10026] 적록색약](https://www.acmicpc.net/problem/10026)|`DFS`|BOJ|Gold5|✅|
+|2022.10.15.토|[[7562] 나이트의 이동](https://www.acmicpc.net/problem/7562)|`BFS`|BOJ|Silver1|✅|
+|2022.10.16.일|[[1389] 케빈 베이컨의 6단계 법칙](https://www.acmicpc.net/problem/1389)|`BFS`|BOJ|Silver1|✅|
 
 ### 📆 2022.10. `week3`
 
 |날짜|문제|분류|출처|난이도|확인|
 |--|--|--|--|--|--|
-|2022.10.17.월|[영역 구하기](https://www.acmicpc.net/problem/2583)|`BFS`|BOJ|Silver1|✅|
-|2022.10.18.화|[DFS BFS](https://www.acmicpc.net/problem/1260)|`BFS` `DFS`|BOJ|Silver2|✅|
+|2022.10.17.월|[[2583] 영역 구하기](https://www.acmicpc.net/problem/2583)|`BFS`|BOJ|Silver1|✅|
+|2022.10.18.화|[[1260] DFS BFS](https://www.acmicpc.net/problem/1260)|`BFS` `DFS`|BOJ|Silver2|✅|
