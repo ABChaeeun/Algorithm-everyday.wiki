@@ -21,3 +21,4 @@
 |날짜|문제|분류|출처|난이도|확인|
 |--|--|--|--|--|--|
 |2022.10.17.월|[영역 구하기](https://www.acmicpc.net/problem/2583)|`BFS`|BOJ|Silver1|✅|
+|2022.10.18.화|[DFS BFS](https://www.acmicpc.net/problem/1260)|`BFS` `DFS`|BOJ|Silver2|✅|
