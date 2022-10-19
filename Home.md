@@ -5,3 +5,4 @@ Welcome to the Algorithm-everyday wiki!
 ### [✏️ 민정(minjung-sys)](https://github.com/ABChaeeun/Algorithm-everyday/wiki/minjung)
 ### [✏️ 소윤(sxyxxnk)](https://github.com/ABChaeeun/Algorithm-everyday/wiki/soyoon)
 ### [✏️ 채영(visionWWW)](https://github.com/ABChaeeun/Algorithm-everyday/wiki/chaeyeong)
+### [✏️ 채영(visionWWW)](https://github.com/ABChaeeun/Algorithm-everyday/wiki/jiyun)
