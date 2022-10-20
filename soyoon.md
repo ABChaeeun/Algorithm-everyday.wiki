@@ -3,4 +3,4 @@
 |날짜|문제|분류|출처|난이도|확인|
 |--|--|--|--|--|--|
 |2022.10.18.화|[[2558] a+b-2](https://www.acmicpc.net/problem/2558)|`수학`|BOJ|Bronze5|✅|
-|2022.10.20.목|[[18108] a+b-2](https://www.acmicpc.net/problem/18108)|`수학`|BOJ|Bronze5|✅|
+|2022.10.20.목|[[18108] 1998년생인 내가 태국에서는 2541년생?!](https://www.acmicpc.net/problem/18108)|`수학`|BOJ|Bronze5|✅|
