@@ -29,4 +29,3 @@
 |2022.10.20.목|[[1986] 지그재그 숫자 ](https://swexpertacademy.com/main/code/problem/problemDetail.do?problemLevel=2&contestProbId=AV5PxmBqAe8DFAUq&categoryId=AV5PxmBqAe8DFAUq&categoryType=CODE&problemTitle=&orderBy=RECOMMEND_COUNT&selectCodeLang=PYTHON&select-1=2&pageSize=10&pageIndex=2)|SWEA|D2|✅|금방 풀었다!|
 |2022.10.21.금|[[14490] 백대열 ](https://www.acmicpc.net/problem/14490)|BOJ|Silver5|✅|`문자열` `수학`|
 |2022.10.|[[1260] DFS와 BFS ](https://www.acmicpc.net/problem/1260)|BOJ|Silver2||`DFS` `BFS`|
-|2022.10.17.월|[[]  ]()|SWEA|D2|||
