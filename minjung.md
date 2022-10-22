@@ -24,3 +24,4 @@
 |2022.10.18.화|[[1260] DFS BFS](https://www.acmicpc.net/problem/1260)|`BFS` `DFS`|BOJ|Silver2|✅|
 |2022.10.20.목|[[2178] 미로 탐색](https://www.acmicpc.net/problem/2178)|`BFS`|BOJ|Silver1|✅|
 |2022.10.21.금|[[2667] 단지번호붙이기](https://www.acmicpc.net/problem/2667)|`BFS`|BOJ|Silver1|✅|
+|2022.10.21.토|[[1012] 유기농 배추](https://www.acmicpc.net/problem/1012)|`BFS`|BOJ|Silver2|✅|
