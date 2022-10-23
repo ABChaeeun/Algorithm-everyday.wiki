@@ -29,3 +29,4 @@
 |2022.10.18.화|[[2293] 동전1](https://github.com/ABChaeeun/Algorithm-everyday/pull/44)|`DP`|BOJ|골드5|✅ 다시 풀어보기 ..|
 |2022.10.19.수|[[11727] 2xn타일링2](https://github.com/ABChaeeun/Algorithm-everyday/pull/48)|`DP`|BOJ|실버3|✅|
 |2022.10.20.목|[[10826] 피보나치 수4](https://github.com/ABChaeeun/Algorithm-everyday/pull/51)|`DP`|BOJ|실버5|✅|
+|2022.10.23.일|[[11048] 이동하기](https://github.com/ABChaeeun/Algorithm-everyday/pull/62)|`DP`|BOJ|실버2|✅|
