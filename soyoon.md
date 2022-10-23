@@ -6,3 +6,4 @@
 |2022.10.20.목|[[18108] 1998년생인 내가 태국에서는 2541년생?!](https://www.acmicpc.net/problem/18108)|`수학`|BOJ|Bronze5|✅|
 |2022.10.21.금|[[4150] 피보나치 수열](https://www.acmicpc.net/problem/4150)|`동적 프로그래밍`|BOJ|Bronze1|✅|
 |2022.10.22.토|[[2193] 피보나치 수열](https://www.acmicpc.net/problem/2193)|`동적 프로그래밍`|BOJ|Silver3|✅|
+|2022.10.23.일|[[1912] 연속합](https://www.acmicpc.net/problem/1912)|`동적 프로그래밍`|BOJ|Silver2|✅|
