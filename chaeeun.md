@@ -29,4 +29,5 @@
 |2022.10.20.목|[[1986] 지그재그 숫자 ](https://swexpertacademy.com/main/code/problem/problemDetail.do?problemLevel=2&contestProbId=AV5PxmBqAe8DFAUq&categoryId=AV5PxmBqAe8DFAUq&categoryType=CODE&problemTitle=&orderBy=RECOMMEND_COUNT&selectCodeLang=PYTHON&select-1=2&pageSize=10&pageIndex=2)|SWEA|D2|✅|금방 풀었다!|
 |2022.10.21.금|[[14490] 백대열 ](https://www.acmicpc.net/problem/14490)|BOJ|실5|✅|`문자열` `수학`|
 |2022.10.22.토|[[1966] 숫자를 정렬하자 ](https://swexpertacademy.com/main/code/problem/problemDetail.do?problemLevel=2&contestProbId=AV5PrmyKAWEDFAUq&categoryId=AV5PrmyKAWEDFAUq&categoryType=CODE&problemTitle=&orderBy=RECOMMEND_COUNT&selectCodeLang=PYTHON&select-1=2&pageSize=10&pageIndex=3)|SWEA|D2|✅|금방 풀었다!|
+|2022.10.23.일|[[1983] 조교의 성적 매기기 ](https://swexpertacademy.com/main/code/problem/problemDetail.do?problemLevel=2&contestProbId=AV5PwGK6AcIDFAUq&categoryId=AV5PwGK6AcIDFAUq&categoryType=CODE&problemTitle=&orderBy=RECOMMEND_COUNT&selectCodeLang=PYTHON&select-1=2&pageSize=10&pageIndex=2)|SWEA|D2|✅||
 |2022.10.|[[1260] DFS와 BFS ](https://www.acmicpc.net/problem/1260)|BOJ|Silver2||`DFS` `BFS`|
