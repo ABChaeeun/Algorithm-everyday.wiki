@@ -30,3 +30,8 @@
 |2022.10.19.수|[[11727] 2xn타일링2](https://github.com/ABChaeeun/Algorithm-everyday/pull/48)|`DP`|BOJ|실버3|✅|
 |2022.10.20.목|[[10826] 피보나치 수4](https://github.com/ABChaeeun/Algorithm-everyday/pull/51)|`DP`|BOJ|실버5|✅|
 |2022.10.23.일|[[11048] 이동하기](https://github.com/ABChaeeun/Algorithm-everyday/pull/62)|`DP`|BOJ|실버2|✅|
+
+### 📆 2022.10. `week4`
+|날짜|문제|분류|출처|난이도|확인|
+|--|--|--|--|--|--|
+|2022.10.24.월|[[11060] 점프점프](https://github.com/ABChaeeun/Algorithm-everyday/pull/69)|`DP`|BOJ|실버2|✅|
