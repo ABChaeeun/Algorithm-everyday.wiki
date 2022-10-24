@@ -26,4 +26,4 @@
 |2022.10.21.금|[[2667] 단지번호붙이기](https://www.acmicpc.net/problem/2667)|`BFS`|BOJ|Silver1|✅|
 |2022.10.22.토|[[1012] 유기농 배추](https://www.acmicpc.net/problem/1012)|`BFS`|BOJ|Silver2|✅|
 |2022.10.23.일|[[7576] 토마토](https://www.acmicpc.net/problem/7576)|`BFS`|BOJ|Gold5|✅|
-|2022.10.24.월|[[4936] 섬의 개수](https://www.acmicpc.net/problem/4936)|`BFS`|BOJ|Silver2|✅|
+|2022.10.24.월|[[4963] 섬의 개수](https://www.acmicpc.net/problem/4963)|`BFS`|BOJ|Silver2|✅|
