@@ -33,3 +33,4 @@
 |--|--|--|--|--|--|
 |2022.10.24.월|[[4963] 섬의 개수](https://www.acmicpc.net/problem/4963)|`BFS`|BOJ|Silver2|✅|
 |2022.10.25.화|[[2468] 안전 영역](https://www.acmicpc.net/problem/2468)|`BFS`|BOJ|Silver1|✅|
+|2022.10.26.수|[[2206] 벽 부수고 이동하기](https://www.acmicpc.net/problem/2206)|`BFS`|BOJ|Gold4|✅|
