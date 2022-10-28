@@ -35,3 +35,5 @@
 |2022.10.25.화|[[2468] 안전 영역](https://www.acmicpc.net/problem/2468)|`BFS`|BOJ|Silver1|✅|
 |2022.10.26.수|[[2206] 벽 부수고 이동하기](https://www.acmicpc.net/problem/2206)|`BFS`|BOJ|Gold4|✅|
 |2022.10.27.목|[[10815] 숫자 카드](https://www.acmicpc.net/problem/10815)|`자료구조`|BOJ|Silver5|✅|
+|2022.10.28.금|[[10816] 숫자 카드 2](https://www.acmicpc.net/problem/10816)|`자료구조`|BOJ|Silver4|✅|
+||[[2644] 촌수 계산 ](https://www.acmicpc.net/problem/2644)|`BFS``DFS`|BOJ|Silver2|✅|
