@@ -36,4 +36,4 @@
 |--|--|--|--|--|--|
 |2022.10.24.월|[[11060] 점프점프](https://github.com/ABChaeeun/Algorithm-everyday/pull/69)|`DP`|BOJ|실버2|✅|
 |2022.10.27.목|[[1010] 다리놓기](https://github.com/ABChaeeun/Algorithm-everyday/pull/77)|`DP`|BOJ|실버5|✅|
-|2022.10.28.금|[[16395] 파스칼의 삼각형](https://github.com/ABChaeeun/Algorithm-everyday/pull/81)|`DP`|BOJ|실버5|
+|2022.10.28.금|[[16395] 파스칼의 삼각형](https://github.com/ABChaeeun/Algorithm-everyday/pull/81)|`DP`|BOJ|실버5|✅|
