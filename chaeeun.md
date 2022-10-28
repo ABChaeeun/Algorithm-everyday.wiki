@@ -38,5 +38,8 @@
 |2022.10.24.월|[[1945] 간단한 소인수분해 ](https://swexpertacademy.com/main/code/problem/problemDetail.do?problemLevel=2&contestProbId=AV5Pl0Q6ANQDFAUq&categoryId=AV5Pl0Q6ANQDFAUq&categoryType=CODE&problemTitle=&orderBy=RECOMMEND_COUNT&selectCodeLang=PYTHON&select-1=2&pageSize=10&pageIndex=3)|SWEA|D2|✅||
 |2022.10.25.화|[[1970] 쉬운 거스름돈 ](https://swexpertacademy.com/main/code/problem/problemDetail.do?problemLevel=2&contestProbId=AV5PsIl6AXIDFAUq&categoryId=AV5PsIl6AXIDFAUq&categoryType=CODE&problemTitle=&orderBy=RECOMMEND_COUNT&selectCodeLang=PYTHON&select-1=2&pageSize=10&pageIndex=2)|SWEA|D2|✅||
 |2022.10.26.수|[[11053] 가장 긴 증가하는 부분수열 ](https://www.acmicpc.net/problem/11053)|BOJ|Silver2|✅||
-|2022.10.27.목|[[2156] 포도주 시식 ](https://www.acmicpc.net/problem/2156)|BOJ|Silver1|✅||
+|2022.10.27.목|[[2156] 포도주 시식 ](https://www.acmicpc.net/problem/2156)|BOJ|Silver1|✅||`DP`|
+|2022.10.28.금|[[13218] 조별과제 ](https://swexpertacademy.com/main/code/problem/problemDetail.do?problemLevel=3&contestProbId=AXzjvCCq-PwDFASs&categoryId=AXzjvCCq-PwDFASs&categoryType=CODE&problemTitle=&orderBy=FIRST_REG_DATETIME&selectCodeLang=PYTHON&select-1=3&pageSize=10&pageIndex=2)|SWEA|D3|✅||
+||[[11736] 평범한 숫자 ](https://swexpertacademy.com/main/code/problem/problemDetail.do?problemLevel=3&contestProbId=AXhh-H-KwUcDFARQ&categoryId=AXhh-H-KwUcDFARQ&categoryType=CODE&problemTitle=&orderBy=FIRST_REG_DATETIME&selectCodeLang=PYTHON&select-1=3&pageSize=10&pageIndex=2)|SWEA|D3|✅||
+|2022.10.|[[2839] 설탕배달 ](https://www.acmicpc.net/problem/2839)|BOJ|Silver4||`DP`|
 |2022.10.|[[1260] DFS와 BFS ](https://www.acmicpc.net/problem/1260)|BOJ|Silver2||`DFS` `BFS`|
