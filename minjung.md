@@ -37,3 +37,4 @@
 |2022.10.27.목|[[10815] 숫자 카드](https://www.acmicpc.net/problem/10815)|`자료구조`|BOJ|Silver5|✅|
 |2022.10.28.금|[[10816] 숫자 카드 2](https://www.acmicpc.net/problem/10816)|`자료구조`|BOJ|Silver4|✅|
 ||[[2644] 촌수 계산 ](https://www.acmicpc.net/problem/2644)|`BFS``DFS`|BOJ|Silver2|✅|
+|2022.10.29.토|[[17298] 오큰수](https://www.acmicpc.net/problem/17298)|`자료구조`|BOJ|Gold4|✅|
