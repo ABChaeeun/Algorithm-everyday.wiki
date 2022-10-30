@@ -39,3 +39,4 @@
 ||[[2644] 촌수 계산 ](https://www.acmicpc.net/problem/2644)|`BFS``DFS`|BOJ|Silver2|✅|
 |2022.10.29.토|[[17298] 오큰수](https://www.acmicpc.net/problem/17298)|`자료구조`|BOJ|Gold4|✅|
 |2022.10.30.일|[[1920] 수 찾기](https://www.acmicpc.net/problem/1920)|`이분탐색`|BOJ|Silver4|✅|
+||[[7569] 토마토](https://www.acmicpc.net/problem/7569)|`BFS`|BOJ|Gold5|✅|
