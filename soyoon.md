@@ -11,3 +11,4 @@
 |2022.10.25.화|[[2475] 검증수](https://www.acmicpc.net/problem/2475)|`수학`|BOJ|Bronze5|✅|
 |2022.10.26.수|[[2609] 최대공약수와 최소공배수](https://www.acmicpc.net/problem/2609)|`수학`|BOJ|Bronze1|✅|
 |2022.10.26.수|[[1924] 2007년](https://www.acmicpc.net/problem/1924)|`수학`|BOJ|Bronze1|✅|
+|2022.10.27.목|[[11726] 2xn 타일링](https://www.acmicpc.net/problem/11726)|`동적 프로그래밍`|BOJ|Silver3|✅|
