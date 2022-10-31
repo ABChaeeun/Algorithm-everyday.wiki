@@ -38,3 +38,8 @@
 |2022.10.27.목|[[1010] 다리놓기](https://github.com/ABChaeeun/Algorithm-everyday/pull/77)|`DP`|BOJ|실버5|✅|
 |2022.10.28.금|[[16395] 파스칼의 삼각형](https://github.com/ABChaeeun/Algorithm-everyday/pull/81)|`DP`|BOJ|실버5|✅|
 |2022.10.30.일|[[10867] 중복 빼고 정렬하기](https://github.com/ABChaeeun/Algorithm-everyday/pull/91)|`정렬`|BOJ|실버5|✅|
+
+### 📆 2022.11. `week1`
+|날짜|문제|분류|출처|난이도|확인|
+|--|--|--|--|--|--|
+|2022.10.31.월|[[11728] 배열합치기](https://github.com/ABChaeeun/Algorithm-everyday/pull/94)|`정렬`|BOJ|실버5|✅|
