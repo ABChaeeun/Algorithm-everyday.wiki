@@ -40,3 +40,9 @@
 |2022.10.29.토|[[17298] 오큰수](https://www.acmicpc.net/problem/17298)|`자료구조`|BOJ|Gold4|✅|
 |2022.10.30.일|[[1920] 수 찾기](https://www.acmicpc.net/problem/1920)|`이분탐색`|BOJ|Silver4|✅|
 ||[[7569] 토마토](https://www.acmicpc.net/problem/7569)|`BFS`|BOJ|Gold5|✅|
+
+### 📆 2022.11. `week1`
+
+|날짜|문제|분류|출처|난이도|확인|
+|--|--|--|--|--|--|
+|2022.10.31.월|[[1654] 랜선 자르기](https://www.acmicpc.net/problem/1654)|`이분탐색`|BOJ|Silver2|✅|
