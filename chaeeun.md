@@ -48,6 +48,6 @@
 
 |날짜|문제|출처|난이도|확인|비고|
 |--|--|--|--|--|--|
-|2022.11.01.화|[[]  ]()||||``|
+|2022.11.01.화|[[2161] 카드1 ](https://www.acmicpc.net/problem/2161)|BOJ|Silver5|✅|`큐`|
 |2022.11.|[[2839] 설탕배달 ](https://www.acmicpc.net/problem/2839)|BOJ|Silver4||`DP`|
 |2022.11.|[[1260] DFS와 BFS ](https://www.acmicpc.net/problem/1260)|BOJ|Silver2||`DFS` `BFS`|
