@@ -43,6 +43,11 @@
 ||[[11736] 평범한 숫자 ](https://swexpertacademy.com/main/code/problem/problemDetail.do?problemLevel=3&contestProbId=AXhh-H-KwUcDFARQ&categoryId=AXhh-H-KwUcDFARQ&categoryType=CODE&problemTitle=&orderBy=FIRST_REG_DATETIME&selectCodeLang=PYTHON&select-1=3&pageSize=10&pageIndex=2)|SWEA|D3|✅||
 |2022.10.29.토|[[10845] 큐 ](https://www.acmicpc.net/problem/10845)|BOJ|Silver4|✅|`큐`|
 |2022.10.30.일|[[10828] 스택 ](https://www.acmicpc.net/problem/10828)|BOJ|Silver4|✅|`스택`|
-|2022.10.31.월|[[]  ]()||||``|
+
+### 📆 2022.11. `week1`
+
+|날짜|문제|출처|난이도|확인|비고|
+|--|--|--|--|--|--|
+|2022.11.01.화|[[]  ]()||||``|
 |2022.11.|[[2839] 설탕배달 ](https://www.acmicpc.net/problem/2839)|BOJ|Silver4||`DP`|
 |2022.11.|[[1260] DFS와 BFS ](https://www.acmicpc.net/problem/1260)|BOJ|Silver2||`DFS` `BFS`|
