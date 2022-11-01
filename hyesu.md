@@ -43,3 +43,4 @@
 |날짜|문제|분류|출처|난이도|확인|
 |--|--|--|--|--|--|
 |2022.10.31.월|[[11728] 배열합치기](https://github.com/ABChaeeun/Algorithm-everyday/pull/94)|`정렬`|BOJ|실버5|✅|
+|2022.11.01.화|[[11004] K번쨰 수](https://github.com/ABChaeeun/Algorithm-everyday/pull/97)|`정렬`|BOJ|실버5|✅|
