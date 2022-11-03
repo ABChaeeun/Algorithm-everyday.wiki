@@ -46,4 +46,4 @@
 |날짜|문제|분류|출처|난이도|확인|
 |--|--|--|--|--|--|
 |2022.10.31.월|[[1654] 랜선 자르기](https://www.acmicpc.net/problem/1654)|`이분탐색`|BOJ|Silver2|✅|
-|2022.11.03.목|[[2805] 랜선 자르기](https://www.acmicpc.net/problem/2805)|`이분탐색`|BOJ|Silver2|✅|
+|2022.11.03.목|[[2805] 나무 자르기](https://www.acmicpc.net/problem/2805)|`이분탐색`|BOJ|Silver2|✅|
