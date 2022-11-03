@@ -13,4 +13,5 @@
 |2022.10.26.수|[[1924] 2007년](https://www.acmicpc.net/problem/1924)|`수학`|BOJ|Bronze1|✅|
 |2022.10.27.목|[[11726] 2xn 타일링](https://www.acmicpc.net/problem/11726)|`동적 프로그래밍`|BOJ|Silver3|✅|
 |2022.10.28.금|[[2156] 포도주 시식](https://www.acmicpc.net/problem/2156)|`동적 프로그래밍`|BOJ|Silver1|✅|
-|2022.11.02.목|[[14502] 연구소](https://www.acmicpc.net/problem/14502)|`구현`|BOJ|Gold4|✅|
+|2022.11.02.수|[[14502] 연구소](https://www.acmicpc.net/problem/14502)|`구현`|BOJ|Gold4|✅|
+|2022.11.03.목|[[1541] 잃어버린 괄호](https://www.acmicpc.net/problem/1541)|`문자열`|BOJ|Silver2|✅|
