@@ -51,5 +51,6 @@
 |2022.11.01.화|[[2161] 카드1 ](https://www.acmicpc.net/problem/2161)|BOJ|Silver5|✅|`큐`|
 |2022.11.02.수|[[1182] 부분수열의 합 ](https://www.acmicpc.net/problem/1182)|BOJ|Silver2|✅|`브루트포스`|
 |2022.11.03.목|[[1436] 영화감독 숌 ](https://www.acmicpc.net/problem/1436)|BOJ|Silver5|✅|`브루트포스`|
+|2022.11.|[[14888] 연산자 끼워넣기 ](https://www.acmicpc.net/problem/14888)|BOJ|Silver1||`브루트포스`|
 |2022.11.|[[2839] 설탕배달 ](https://www.acmicpc.net/problem/2839)|BOJ|Silver4||`DP`|
 |2022.11.|[[1260] DFS와 BFS ](https://www.acmicpc.net/problem/1260)|BOJ|Silver2||`DFS` `BFS`|
