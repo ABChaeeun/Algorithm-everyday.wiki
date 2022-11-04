@@ -48,3 +48,4 @@
 |2022.10.31.월|[[1654] 랜선 자르기](https://www.acmicpc.net/problem/1654)|`이분탐색`|BOJ|Silver2|✅|
 |2022.11.03.목|[[2805] 나무 자르기](https://www.acmicpc.net/problem/2805)|`이분탐색`|BOJ|Silver2|✅|
 |2022.11.04.금|[[2110] 공유기 설치](https://www.acmicpc.net/problem/2110)|`이분탐색`|BOJ|Gold4|✅|
+||[[1697] 숨바꼭질](https://www.acmicpc.net/problem/1697)|`BFS`|BOJ|Silver1|✅|
