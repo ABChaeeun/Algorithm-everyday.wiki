@@ -15,3 +15,4 @@
 |2022.10.28.금|[[2156] 포도주 시식](https://www.acmicpc.net/problem/2156)|`동적 프로그래밍`|BOJ|Silver1|✅|
 |2022.11.02.수|[[14502] 연구소](https://www.acmicpc.net/problem/14502)|`구현`|BOJ|Gold4|✅|
 |2022.11.03.목|[[1541] 잃어버린 괄호](https://www.acmicpc.net/problem/1541)|`문자열`|BOJ|Silver2|✅|
+|2022.11.04.금|[[4949] 균형잡힌 세상](https://www.acmicpc.net/problem/4949)|`문자열`|BOJ|Silver4|✅|
