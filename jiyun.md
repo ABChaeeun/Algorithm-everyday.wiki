@@ -18,7 +18,7 @@
 
 |날짜|문제|분류|출처|난이도|확인|
 |--|--|--|--|--|--|
-|2022.11.01.월|[[2003] 수들의 합2](https://www.acmicpc.net/problem/2003)|`Brush Force`|BOJ|실버4|✅|
-|2022.11.03.월|[[14501] 퇴사](https://www.acmicpc.net/problem/14501)|`Brush Force + DP`|BOJ|실버3|✅|
-|2022.11.04.월|[[15650] n과 m(2)](https://www.acmicpc.net/problem/15650)|`백트래킹`|BOJ|실버3|✅|
-
+|2022.11.01.화|[[2003] 수들의 합2](https://www.acmicpc.net/problem/2003)|`Brush Force`|BOJ|실버4|✅|
+|2022.11.03.목|[[14501] 퇴사](https://www.acmicpc.net/problem/14501)|`Brush Force + DP`|BOJ|실버3|✅|
+|2022.11.04.금|[[15650] n과 m(2)](https://www.acmicpc.net/problem/15650)|`백트래킹`|BOJ|실버3|✅|
+|2022.11.04.토|[[15651] n과 m(3)](https://www.acmicpc.net/problem/15651)|`백트래킹`|BOJ|실버3|✅|
