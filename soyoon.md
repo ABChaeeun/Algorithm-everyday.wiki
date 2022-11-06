@@ -16,6 +16,5 @@
 |2022.11.02.수|[[14502] 연구소](https://www.acmicpc.net/problem/14502)|`구현`|BOJ|Gold4|✅|
 |2022.11.03.목|[[1541] 잃어버린 괄호](https://www.acmicpc.net/problem/1541)|`문자열`|BOJ|Silver2|✅|
 |2022.11.04.금|[[4949] 균형잡힌 세상](https://www.acmicpc.net/problem/4949)|`문자열`|BOJ|Silver4|✅|
-|2022.11.06.일|[[9251] LCS](https://www.acmicpc.net/problem/4949)|`문자열`|BOJ|Gold5|✅|
-
 |2022.11.05.토|[[1764] 듣보잡](https://www.acmicpc.net/problem/1764)|`문자열`|BOJ|Silver4|✅|
+|2022.11.06.일|[[9251] LCS](https://www.acmicpc.net/problem/4949)|`문자열`|BOJ|Gold5|✅|
