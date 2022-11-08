@@ -50,4 +50,10 @@
 |2022.11.04.금|[[2110] 공유기 설치](https://www.acmicpc.net/problem/2110)|`이분탐색`|BOJ|Gold4|✅|
 ||[[1697] 숨바꼭질](https://www.acmicpc.net/problem/1697)|`BFS`|BOJ|Silver1|✅|
 |2022.11.05.토|[[1300] k번째 수](https://www.acmicpc.net/problem/1300)|`이분탐색`|BOJ|Gold2|✅|
+
+### 📆 2022.11. `week2`
+
+|날짜|문제|분류|출처|난이도|확인|
+|--|--|--|--|--|--|
 |2022.11.07.월|[[16236] 아기 상어](https://www.acmicpc.net/problem/16236)|`BFS`|BOJ|Gold3|✅|
+|2022.11.08.화|[[2252] 줄 세우기](https://www.acmicpc.net/problem/2252)|`위상정렬`|BOJ|Gold3|✅|
