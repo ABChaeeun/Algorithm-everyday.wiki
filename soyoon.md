@@ -19,3 +19,4 @@
 |2022.11.05.토|[[1764] 듣보잡](https://www.acmicpc.net/problem/1764)|`문자열`|BOJ|Silver4|✅|
 |2022.11.06.일|[[9251] LCS](https://www.acmicpc.net/problem/4949)|`문자열`|BOJ|Gold5|✅|
 |2022.11.07.월|[[1259] 팰린드롬수](https://www.acmicpc.net/problem/1259)|`문자열`|BOJ|Bronze1|✅|
+|2022.11.08.화|[[5430] AC](https://www.acmicpc.net/problem/5430)|`문자열`|BOJ|Gold5|✅|
