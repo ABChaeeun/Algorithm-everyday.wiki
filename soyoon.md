@@ -20,4 +20,5 @@
 |2022.11.06.일|[[9251] LCS](https://www.acmicpc.net/problem/4949)|`문자열`|BOJ|Gold5|✅|
 |2022.11.07.월|[[1259] 팰린드롬수](https://www.acmicpc.net/problem/1259)|`문자열`|BOJ|Bronze1|✅|
 |2022.11.08.화|[[5430] AC](https://www.acmicpc.net/problem/5430)|`문자열`|BOJ|Gold5|✅|
-|2022.11.09.수|[[9093] AC](https://www.acmicpc.net/problem/9093)|`문자열`|BOJ|Bronze1|✅|
+|2022.11.09.수|[[9093] 단어 뒤집기](https://www.acmicpc.net/problem/9093)|`문자열`|BOJ|Bronze1|✅|
+|2022.11.10.목|[[11399] ATM](https://www.acmicpc.net/problem/11399)|`그리디 알고리즘`|BOJ|Silver4|✅|
