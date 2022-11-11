@@ -58,3 +58,4 @@
 |2022.11.07.월|[[16236] 아기 상어](https://www.acmicpc.net/problem/16236)|`BFS`|BOJ|Gold3|✅|
 |2022.11.08.화|[[2252] 줄 세우기](https://www.acmicpc.net/problem/2252)|`위상정렬`|BOJ|Gold3|✅|
 |2022.11.09.수|[[2775] 부녀회장이 될테야](https://www.acmicpc.net/problem/2775)|`DP`|BOJ|Bronze1|✅|
+|2022.11.11.금|[[10844] 쉬운 계단 수](https://www.acmicpc.net/problem/10844)|`DP`|BOJ|Silver1|✅|
