@@ -30,3 +30,6 @@
 |--|--|--|--|--|--|
 |2022.11.07.월|[[15649] n과 m](https://www.acmicpc.net/problem/15649)|`백트래킹`|BOJ|실버3|✅|
 |2022.11.08.화|[[1003] 피보나치 함수](https://www.acmicpc.net/problem/1003)|`DP`|BOJ|실버3|✅|
+|2022.11.10.목|[[11727] 2xn 타일링(2)](https://www.acmicpc.net/problem/11727)|`DP`|BOJ|실버3|✅|
+|2022.11.11.금|[[1149] RGB거리)](https://www.acmicpc.net/problem/1149)|`DP`|BOJ|실버1|✅|
+
