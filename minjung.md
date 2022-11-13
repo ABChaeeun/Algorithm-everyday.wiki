@@ -60,4 +60,5 @@
 |2022.11.09.수|[[2775] 부녀회장이 될테야](https://www.acmicpc.net/problem/2775)|`DP`|BOJ|Bronze1|✅|
 |2022.11.11.금|[[10844] 쉬운 계단 수](https://www.acmicpc.net/problem/10844)|`DP`|BOJ|Silver1|✅|
 |2022.11.12.토|[[9461] 파도반수열](https://www.acmicpc.net/problem/9461)|`DP`|BOJ|Silver3|✅|
+|2022.11.13.일|[[2156] 포도주 시식](https://www.acmicpc.net/problem/2156)|`DP`|BOJ|Silver1|✅|
 
