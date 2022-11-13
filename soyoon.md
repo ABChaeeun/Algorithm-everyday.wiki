@@ -24,3 +24,4 @@
 |2022.11.10.목|[[11399] ATM](https://www.acmicpc.net/problem/11399)|`그리디 알고리즘`|BOJ|Silver4|✅|
 |2022.11.11.금|[[1931] 회의실 배정](https://www.acmicpc.net/problem/11399)|`그리디 알고리즘`|BOJ|Silver1|✅|
 |2022.11.12.토|[[11047] 동전 0](https://www.acmicpc.net/problem/11047)|`그리디 알고리즘`|BOJ|Silver4|✅|
+|2022.11.13.일|[[2743] 동전 0](https://www.acmicpc.net/problem/2743)|`문자열`|BOJ|Bronze5|✅|
