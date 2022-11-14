@@ -62,3 +62,8 @@
 |2022.11.12.토|[[9461] 파도반수열](https://www.acmicpc.net/problem/9461)|`DP`|BOJ|Silver3|✅|
 |2022.11.13.일|[[2156] 포도주 시식](https://www.acmicpc.net/problem/2156)|`DP`|BOJ|Silver1|✅|
 
+### 📆 2022.11. `week3`
+
+|날짜|문제|분류|출처|난이도|확인|
+|--|--|--|--|--|--|
+|2022.11.14.월|[[14501] 퇴사](https://www.acmicpc.net/problem/14501)|`DP`|BOJ|Silver3|✅|
