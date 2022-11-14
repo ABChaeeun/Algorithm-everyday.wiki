@@ -25,3 +25,4 @@
 |2022.11.11.금|[[1931] 회의실 배정](https://www.acmicpc.net/problem/11399)|`그리디 알고리즘`|BOJ|Silver1|✅|
 |2022.11.12.토|[[11047] 동전 0](https://www.acmicpc.net/problem/11047)|`그리디 알고리즘`|BOJ|Silver4|✅|
 |2022.11.13.일|[[2743] 단어 길이 재기](https://www.acmicpc.net/problem/2743)|`문자열`|BOJ|Bronze5|✅|
+|2022.11.14.월|[[5988] 홀수일까 짝수일까](https://www.acmicpc.net/problem/5988)|`문자열`|BOJ|Bronze3|✅|
