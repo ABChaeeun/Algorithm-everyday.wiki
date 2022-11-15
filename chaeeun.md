@@ -72,7 +72,7 @@
 |날짜|문제|출처|난이도|확인|비고|
 |--|--|--|--|--|--|
 |2022.11.14.월|[[10804] 문자열의 거울상 ](https://swexpertacademy.com/main/code/problem/problemDetail.do?problemLevel=3&contestProbId=AXTC0x16D8EDFASe&categoryId=AXTC0x16D8EDFASe&categoryType=CODE&problemTitle=&orderBy=FIRST_REG_DATETIME&selectCodeLang=PYTHON&select-1=3&pageSize=10&pageIndex=3)|SWEA|D3|✅|10m|
-|2022.11.14.월|[[1209] sum ](https://swexpertacademy.com/main/code/problem/problemDetail.do?problemLevel=3&contestProbId=AV13_BWKACUCFAYh&categoryId=AV13_BWKACUCFAYh&categoryType=CODE&problemTitle=&orderBy=RECOMMEND_COUNT&selectCodeLang=PYTHON&select-1=3&pageSize=10&pageIndex=1)|SWEA|D3|✅||
+|2022.11.15.화|[[1209] sum ](https://swexpertacademy.com/main/code/problem/problemDetail.do?problemLevel=3&contestProbId=AV13_BWKACUCFAYh&categoryId=AV13_BWKACUCFAYh&categoryType=CODE&problemTitle=&orderBy=RECOMMEND_COUNT&selectCodeLang=PYTHON&select-1=3&pageSize=10&pageIndex=1)|SWEA|D3|✅||
 |2022.11.|[[14888] 연산자 끼워넣기 ](https://www.acmicpc.net/problem/14888)|BOJ|Silver1||`브루트포스`|
 |2022.11.|[[2839] 설탕배달 ](https://www.acmicpc.net/problem/2839)|BOJ|Silver4||`DP`|
 |2022.11.|[[1260] DFS와 BFS ](https://www.acmicpc.net/problem/1260)|BOJ|Silver2||`DFS` `BFS`|
