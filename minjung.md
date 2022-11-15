@@ -67,4 +67,4 @@
 |날짜|문제|분류|출처|난이도|확인|
 |--|--|--|--|--|--|
 |2022.11.14.월|[[14501] 퇴사](https://www.acmicpc.net/problem/14501)|`DP`|BOJ|Silver3|✅|
-|2022.11.15.화|[[1010] 퇴사](https://www.acmicpc.net/problem/1010)|`DP`|BOJ|Silver5|✅|
+|2022.11.15.화|[[1010] 다리놓기](https://www.acmicpc.net/problem/1010)|`DP`|BOJ|Silver5|✅|
