@@ -27,3 +27,4 @@
 |2022.11.13.일|[[2743] 단어 길이 재기](https://www.acmicpc.net/problem/2743)|`문자열`|BOJ|Bronze5|✅|
 |2022.11.14.월|[[5988] 홀수일까 짝수일까](https://www.acmicpc.net/problem/5988)|`문자열`|BOJ|Bronze3|✅|
 |2022.11.15.화|[[1212] 8진수 2진수](https://www.acmicpc.net/problem/1212)|`문자열`|BOJ|Bronze2|✅|
+|2022.11.16.수|[[11656] 접미사 배열](https://www.acmicpc.net/problem/11656)|`문자열`|BOJ|Silver4|✅|
