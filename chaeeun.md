@@ -75,6 +75,7 @@
 |2022.11.15.화|[[1209] sum ](https://swexpertacademy.com/main/code/problem/problemDetail.do?problemLevel=3&contestProbId=AV13_BWKACUCFAYh&categoryId=AV13_BWKACUCFAYh&categoryType=CODE&problemTitle=&orderBy=RECOMMEND_COUNT&selectCodeLang=PYTHON&select-1=3&pageSize=10&pageIndex=1)|SWEA|D3|✅||
 |2022.11.16.수|[[5431] 민석이의 과제 체크하기 ](https://swexpertacademy.com/main/code/problem/problemDetail.do?problemLevel=3&contestProbId=AWVl3rWKDBYDFAXm&categoryId=AWVl3rWKDBYDFAXm&categoryType=CODE&problemTitle=&orderBy=RECOMMEND_COUNT&selectCodeLang=PYTHON&select-1=3&pageSize=10&pageIndex=3)|SWEA|D3|✅|10m|
 |2022.11.17.목|[[2817] 부분 수열의 합 ](https://swexpertacademy.com/main/code/problem/problemDetail.do?problemLevel=3&contestProbId=AV7IzvG6EksDFAXB&categoryId=AV7IzvG6EksDFAXB&categoryType=CODE&problemTitle=&orderBy=RECOMMEND_COUNT&selectCodeLang=PYTHON&select-1=3&pageSize=10&pageIndex=1&&&&&&&&&&)|SWEA|D3|✅||
+|2022.11.18.금|[[1217] 거듭 제곱 ](https://swexpertacademy.com/main/code/problem/problemDetail.do?problemLevel=3&contestProbId=AV14dUIaAAUCFAYD&categoryId=AV14dUIaAAUCFAYD&categoryType=CODE&problemTitle=&orderBy=RECOMMEND_COUNT&selectCodeLang=PYTHON&select-1=3&pageSize=10&pageIndex=3)|SWEA|D3|✅||
 |2022.11.|[[14888] 연산자 끼워넣기 ](https://www.acmicpc.net/problem/14888)|BOJ|Silver1||`브루트포스`|
 |2022.11.|[[2839] 설탕배달 ](https://www.acmicpc.net/problem/2839)|BOJ|Silver4||`DP`|
 |2022.11.|[[1260] DFS와 BFS ](https://www.acmicpc.net/problem/1260)|BOJ|Silver2||`DFS` `BFS`|
