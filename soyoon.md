@@ -29,3 +29,4 @@
 |2022.11.15.화|[[1212] 8진수 2진수](https://www.acmicpc.net/problem/1212)|`문자열`|BOJ|Bronze2|✅|
 |2022.11.16.수|[[11656] 접미사 배열](https://www.acmicpc.net/problem/11656)|`문자열`|BOJ|Silver4|✅|
 |2022.11.17.목|[[10844] 쉬운 계단수](https://www.acmicpc.net/problem/10844)|`동적 프로그래밍`|BOJ|Silver1|✅|
+|2022.11.19.토|[[10953] A+B-6](https://www.acmicpc.net/problem/10953)|`문자열`|BOJ|Bronze3|✅|
