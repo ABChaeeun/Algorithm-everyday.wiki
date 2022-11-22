@@ -78,6 +78,12 @@
 |2022.11.18.금|[[1217] 거듭 제곱 ](https://swexpertacademy.com/main/code/problem/problemDetail.do?problemLevel=3&contestProbId=AV14dUIaAAUCFAYD&categoryId=AV14dUIaAAUCFAYD&categoryType=CODE&problemTitle=&orderBy=RECOMMEND_COUNT&selectCodeLang=PYTHON&select-1=3&pageSize=10&pageIndex=3)|SWEA|D3|✅||
 |2022.11.19.토|[[4299] 태혁이의 사랑은 타이밍 ](https://swexpertacademy.com/main/code/problem/problemDetail.do?problemLevel=3&contestProbId=AWLv6mx6htoDFAVV&categoryId=AWLv6mx6htoDFAVV&categoryType=CODE&problemTitle=&orderBy=RECOMMEND_COUNT&selectCodeLang=PYTHON&select-1=3&pageSize=10&pageIndex=4)|SWEA|D3|✅|10m|
 |2022.11.20.일|[[1213] String ](https://swexpertacademy.com/main/code/problem/problemDetail.do?problemLevel=3&contestProbId=AV14P0c6AAUCFAYi&categoryId=AV14P0c6AAUCFAYi&categoryType=CODE&problemTitle=&orderBy=INQUERY_COUNT&selectCodeLang=PYTHON&select-1=3&pageSize=10&pageIndex=1)|SWEA|D3|✅|마지막에 도움|
+
+### 📆 2022.11. `week4`
+
+|날짜|문제|출처|난이도|확인|비고|
+|--|--|--|--|--|--|
+|2022.11.|[[72410] 신규 아이디 추천 ](https://school.programmers.co.kr/learn/courses/30/lessons/72410)|Programmers|level1|✅||
 |2022.11.|[[14888] 연산자 끼워넣기 ](https://www.acmicpc.net/problem/14888)|BOJ|Silver1||`브루트포스`|
 |2022.11.|[[2839] 설탕배달 ](https://www.acmicpc.net/problem/2839)|BOJ|Silver4||`DP`|
 |2022.11.|[[1260] DFS와 BFS ](https://www.acmicpc.net/problem/1260)|BOJ|Silver2||`DFS` `BFS`|
