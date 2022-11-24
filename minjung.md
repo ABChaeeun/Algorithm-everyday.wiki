@@ -68,3 +68,17 @@
 |--|--|--|--|--|--|
 |2022.11.14.월|[[14501] 퇴사](https://www.acmicpc.net/problem/14501)|`DP`|BOJ|Silver3|✅|
 |2022.11.15.화|[[1010] 다리놓기](https://www.acmicpc.net/problem/1010)|`DP`|BOJ|Silver5|✅|
+|2022.11.17.목|[[] 카드구매하기](https://www.acmicpc.net/problem/1010)|`DP`|BOJ|Silver1|✅|
+|2022.11.18.금|[[] 세 수 ](https://www.acmicpc.net/problem/1010)|`DP`|BOJ|Silver1|✅|
+
+### 📆 2022.11. `week4`
+
+|날짜|문제|분류|출처|난이도|확인|
+|--|--|--|--|--|--|
+|2022.11.21.월|[게임 맵 최단거리](https://www.acmicpc.net/problem/14501)|`DP`|Programmers|Level2|✅|
+|2022.11.22.화|[카펫](https://www.acmicpc.net/problem/14501)|`DP`|Programmers|Level2|✅|
+||[정수삼각형](https://www.acmicpc.net/problem/14501)|`DP`|Programmers|Level2|✅|
+|2022.11.24.목|[[9465] 스티커](https://www.acmicpc.net/problem/9465)|`DP`|BOJ|Silver1|✅|
+
+
+
