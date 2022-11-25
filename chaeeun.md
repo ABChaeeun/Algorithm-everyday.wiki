@@ -86,6 +86,7 @@
 |2022.11.22.화|[[72410] 신규 아이디 추천 ](https://school.programmers.co.kr/learn/courses/30/lessons/72410)|Programmers|Lv1|✅||
 |2022.11.23.수|[[10814] 나이순 정렬 ](https://www.acmicpc.net/problem/10814)|BOJ|Silver5|✅||
 |2022.11.24.목|[[81301] 숫자 문자열과 영단어 ](https://school.programmers.co.kr/learn/courses/30/lessons/81301)|Programmers|Lv1|✅||
+|2022.11.25.금|[[118666] 성격 유형 검사하기 ](https://school.programmers.co.kr/learn/courses/30/lessons/118666)|Programmers|Lv1|✅|40m|
 |2022.11.|[[14888] 연산자 끼워넣기 ](https://www.acmicpc.net/problem/14888)|BOJ|Silver1||`브루트포스`|
 |2022.11.|[[2839] 설탕배달 ](https://www.acmicpc.net/problem/2839)|BOJ|Silver4||`DP`|
 |2022.11.|[[1260] DFS와 BFS ](https://www.acmicpc.net/problem/1260)|BOJ|Silver2||`DFS` `BFS`|
