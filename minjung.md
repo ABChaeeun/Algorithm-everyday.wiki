@@ -81,6 +81,6 @@
 |2022.11.24.목|[[9465] 스티커](https://www.acmicpc.net/problem/9465)|`DP`|BOJ|Silver1|✅|
 |2022.11.25.금|[[2133] 타일 채우기](https://www.acmicpc.net/problem/2133)|`DP`|BOJ|Gold4|✅|
 |2022.11.26.토|[[11048] 이동하기](https://www.acmicpc.net/problem/11048)|`DP`|BOJ|Silver2|✅|
-
+|2022.11.27.일|[[2565] 전깃줄](https://www.acmicpc.net/problem/2565)|`DP`|BOJ|Gold5|✅|
 
 
