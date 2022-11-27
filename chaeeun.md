@@ -88,6 +88,12 @@
 |2022.11.24.목|[[81301] 숫자 문자열과 영단어 ](https://school.programmers.co.kr/learn/courses/30/lessons/81301)|Programmers|Lv1|✅||
 |2022.11.25.금|[[118666] 성격 유형 검사하기 ](https://school.programmers.co.kr/learn/courses/30/lessons/118666)|Programmers|Lv1|✅|40m|
 |2022.11.26.토|[[118667] 두 큐 합 같게 만들기 ](https://school.programmers.co.kr/learn/courses/30/lessons/118667)|Programmers|Lv2|✅|다시풀어보기|
+|2022.11.27.일|[[72413] 합승 택시 요금 ](https://school.programmers.co.kr/learn/courses/30/lessons/72413)|Programmers|Lv3|✅|다시풀어보기|
+
+### 📆 2022.12. `week1`
+
+|날짜|문제|출처|난이도|확인|비고|
+|--|--|--|--|--|--|
 |2022.11.|[[14888] 연산자 끼워넣기 ](https://www.acmicpc.net/problem/14888)|BOJ|Silver1||`브루트포스`|
 |2022.11.|[[2839] 설탕배달 ](https://www.acmicpc.net/problem/2839)|BOJ|Silver4||`DP`|
 |2022.11.|[[1260] DFS와 BFS ](https://www.acmicpc.net/problem/1260)|BOJ|Silver2||`DFS` `BFS`|
