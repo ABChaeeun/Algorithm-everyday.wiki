@@ -90,10 +90,11 @@
 |2022.11.26.토|[[118667] 두 큐 합 같게 만들기 ](https://school.programmers.co.kr/learn/courses/30/lessons/118667)|Programmers|Lv2|✅|다시풀어보기|
 |2022.11.27.일|[[72413] 합승 택시 요금 ](https://school.programmers.co.kr/learn/courses/30/lessons/72413)|Programmers|Lv3|✅|다시풀어보기|
 
-### 📆 2022.12. `week1`
+### 📆 2022.11. `week5`
 
 |날짜|문제|출처|난이도|확인|비고|
 |--|--|--|--|--|--|
+|2022.11.28.|[[10989] 수 정렬하기 ](https://www.acmicpc.net/problem/10989)|BOJ|Bronze4||`정렬`|
 |2022.11.|[[14888] 연산자 끼워넣기 ](https://www.acmicpc.net/problem/14888)|BOJ|Silver1||`브루트포스`|
 |2022.11.|[[2839] 설탕배달 ](https://www.acmicpc.net/problem/2839)|BOJ|Silver4||`DP`|
 |2022.11.|[[1260] DFS와 BFS ](https://www.acmicpc.net/problem/1260)|BOJ|Silver2||`DFS` `BFS`|
