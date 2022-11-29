@@ -82,6 +82,11 @@
 |2022.11.25.금|[[2133] 타일 채우기](https://www.acmicpc.net/problem/2133)|`DP`|BOJ|Gold4|✅|
 |2022.11.26.토|[[11048] 이동하기](https://www.acmicpc.net/problem/11048)|`DP`|BOJ|Silver2|✅|
 |2022.11.27.일|[[2565] 전깃줄](https://www.acmicpc.net/problem/2565)|`DP`|BOJ|Gold5|✅|
+
+### 📆 2022.12. `week1`
+
+|날짜|문제|분류|출처|난이도|확인|
+|--|--|--|--|--|--|
 |2022.11.29.화|[[2225] 분해합](https://www.acmicpc.net/problem/2225)|`DP`|BOJ|Gold5|✅|
 
 
