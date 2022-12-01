@@ -88,5 +88,6 @@
 |날짜|문제|분류|출처|난이도|확인|
 |--|--|--|--|--|--|
 |2022.11.29.화|[[2225] 분해합](https://www.acmicpc.net/problem/2225)|`DP`|BOJ|Gold5|✅|
+|2022.12.01.목|[[1309] 동물원](https://www.acmicpc.net/problem/1309)|`DP`|BOJ|Silver1|✅|
 
 
