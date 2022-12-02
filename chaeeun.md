@@ -98,12 +98,12 @@
 |2022.11.29.화|[[1312] 소수 ](https://www.acmicpc.net/problem/1312)|BOJ|Silver5|✅|`수학`|
 |2022.11.30.수|[[17294] 귀여운 수~ε٩(๑> ₃ <)۶з ](https://www.acmicpc.net/problem/17294)|BOJ|Bronze1|✅|`수학` `구현`|
 |2022.12.01.목|[[1181] 단어 정렬 ](https://www.acmicpc.net/problem/1181)|BOJ|Silver5|✅|`정렬` `문자열`|
+|2022.12.02.금|[[1912] 연속합 ](https://www.acmicpc.net/problem/1912)|BOJ|Silver2||`DP`|
 
 ### 언젠간 풀것들
 
 |날짜|문제|출처|난이도|확인|비고|
 |--|--|--|--|--|--|
-|2022.12.|[[1912] 연속합 ](https://www.acmicpc.net/problem/1912)|BOJ|Silver2||`DP`|
 |2022.12.|[[14888] 연산자 끼워넣기 ](https://www.acmicpc.net/problem/14888)|BOJ|Silver1||`브루트포스`|
 |2022.12.|[[2839] 설탕배달 ](https://www.acmicpc.net/problem/2839)|BOJ|Silver4||`DP`|
 |2022.12.|[[1260] DFS와 BFS ](https://www.acmicpc.net/problem/1260)|BOJ|Silver2||`DFS` `BFS`|
