@@ -89,5 +89,6 @@
 |--|--|--|--|--|--|
 |2022.11.29.화|[[2225] 분해합](https://www.acmicpc.net/problem/2225)|`DP`|BOJ|Gold5|✅|
 |2022.12.01.목|[[1309] 동물원](https://www.acmicpc.net/problem/1309)|`DP`|BOJ|Silver1|✅|
+|2022.12.02.금|[[1916] 최소 비용 구하기](https://www.acmicpc.net/problem/1916)|`BFS` `다익스트라`|BOJ|Gold5|✅|
 
 
