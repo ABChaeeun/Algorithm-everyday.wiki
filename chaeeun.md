@@ -99,6 +99,8 @@
 |2022.11.30.수|[[17294] 귀여운 수~ε٩(๑> ₃ <)۶з ](https://www.acmicpc.net/problem/17294)|BOJ|Bronze1|✅|`수학` `구현`|
 |2022.12.01.목|[[1181] 단어 정렬 ](https://www.acmicpc.net/problem/1181)|BOJ|Silver5|✅|`정렬` `문자열`|
 |2022.12.02.금|[[1912] 연속합 ](https://www.acmicpc.net/problem/1912)|BOJ|Silver2|✅|`DP`|
+|2022.12.03.토|[[67258] 보석 쇼핑 ](https://school.programmers.co.kr/learn/courses/30/lessons/67258
+)|Programmers|Lv3|✅|또보기|
 
 ### 언젠간 풀것들
 
