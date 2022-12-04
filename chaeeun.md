@@ -100,7 +100,7 @@
 |2022.12.01.목|[[1181] 단어 정렬 ](https://www.acmicpc.net/problem/1181)|BOJ|Silver5|✅|`정렬` `문자열`|
 |2022.12.02.금|[[1912] 연속합 ](https://www.acmicpc.net/problem/1912)|BOJ|Silver2|✅|`DP`|
 |2022.12.03.토|[[67258] 보석 쇼핑 ](https://school.programmers.co.kr/learn/courses/30/lessons/67258)|Programmers|Lv3|✅|또보기|
-|2022.12.04.일|[[2839] 설탕배달 ](https://www.acmicpc.net/problem/2839)|BOJ|Silver4||`그리디` or `DP`|
+|2022.12.04.일|[[2839] 설탕배달 ](https://www.acmicpc.net/problem/2839)|BOJ|Silver4|✅|`그리디` or `DP` DP로 다시 풀기|
 
 ### 언젠간 풀것들
 
