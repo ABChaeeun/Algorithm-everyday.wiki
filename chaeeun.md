@@ -106,14 +106,14 @@
 
 |날짜|문제|출처|난이도|확인|비고|
 |--|--|--|--|--|--|
-|2022.12.06.화|[[2941] 크로아티아 알파벳 ](https://www.acmicpc.net/problem/2941)|BOJ|Silver5||`문자열`|
-|2022.12.11.일|[[7568] 덩치 ](https://www.acmicpc.net/problem/7568)|BOJ|Silver5||`브루트포스`|
+|2022.12.06.화|[[2941] 크로아티아 알파벳 ](https://www.acmicpc.net/problem/2941)|BOJ|Silver5|✅|`문자열`|
+|2022.12.11.일|[[7568] 덩치 ](https://www.acmicpc.net/problem/7568)|BOJ|Silver5|✅|`브루트포스`|
 
 ### 📆 2022.12. `week2`
 
 |날짜|문제|출처|난이도|확인|비고|
 |--|--|--|--|--|--|
-|2022.12.12.월|[[14912] 숫자 빈도수 ](https://www.acmicpc.net/problem/14912)|BOJ|Silver5||`브루트포스`|
+|2022.12.12.월|[[14912] 숫자 빈도수 ](https://www.acmicpc.net/problem/14912)|BOJ|Silver5|✅|`브루트포스`|
 
 ### 언젠간 풀것들
 
