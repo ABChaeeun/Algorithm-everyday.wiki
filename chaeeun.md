@@ -116,7 +116,7 @@
 |2022.12.12.월|[[14912] 숫자 빈도수 ](https://www.acmicpc.net/problem/14912)|BOJ|Silver5|✅|`브루트포스`|
 |2022.12.13.화|[[1920] 수 찾기 ](https://www.acmicpc.net/problem/1920)|BOJ|Silver5|✅|`자료구조`|
 |2022.12.15.목|[[12916] 문자열 내 p와 y의 개수 ](https://school.programmers.co.kr/learn/courses/30/lessons/12916?language=javascript)|Programmers|Lv1|✅||
-|2022.12.15.목|[[12939] 최댓값과 최솟값 ](https://school.programmers.co.kr/learn/courses/30/lessons/12916?language=javascript)|Programmers|Lv1|✅||
+||[[12939] 최댓값과 최솟값 ](https://school.programmers.co.kr/learn/courses/30/lessons/12916?language=javascript)|Programmers|Lv1|✅||
 
 
 ### 언젠간 풀것들
