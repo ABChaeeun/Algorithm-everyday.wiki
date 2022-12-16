@@ -117,6 +117,7 @@
 |2022.12.13.화|[[1920] 수 찾기 ](https://www.acmicpc.net/problem/1920)|BOJ|Silver5|✅|`자료구조`|
 |2022.12.15.목|[[12916] 문자열 내 p와 y의 개수 ](https://school.programmers.co.kr/learn/courses/30/lessons/12916?language=javascript)|Programmers|Lv1|✅||
 ||[[12939] 최댓값과 최솟값 ](https://school.programmers.co.kr/learn/courses/30/lessons/12916?language=javascript)|Programmers|Lv1|✅||
+|2022.12.16.금|[[12941] 최솟값 만들기 ](https://school.programmers.co.kr/learn/courses/30/lessons/12941#)|Programmers|Lv2|✅||
 
 
 ### 언젠간 풀것들
