@@ -119,6 +119,7 @@
 ||[[12939] 최댓값과 최솟값 ](https://school.programmers.co.kr/learn/courses/30/lessons/12916?language=javascript)|Programmers|Lv2|✅||
 |2022.12.16.금|[[12941] 최솟값 만들기 ](https://school.programmers.co.kr/learn/courses/30/lessons/12941#)|Programmers|Lv2|✅|1h..|
 ||[[12911] 다음 큰 숫자 ](https://school.programmers.co.kr/learn/courses/30/lessons/12911)|Programmers|Lv2|✅||
+||[[42842] 카펫 ](https://school.programmers.co.kr/learn/courses/30/lessons/42842)|Programmers|Lv2|✅||
 
 ### 언젠간 풀것들
 
