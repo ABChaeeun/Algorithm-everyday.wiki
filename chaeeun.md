@@ -121,6 +121,7 @@
 ||[[12911] 다음 큰 숫자 ](https://school.programmers.co.kr/learn/courses/30/lessons/12911)|Programmers|Lv2|✅|금방풂!|
 ||[[42842] 카펫 ](https://school.programmers.co.kr/learn/courses/30/lessons/42842)|Programmers|Lv2|✅|금방풂!|
 |2022.12.17.토|[[12973] 짝지어 제거하기 ](https://school.programmers.co.kr/learn/courses/30/lessons/12973)|Programmers|Lv2|✅|스택|
+|2022.12.18.일|[[76502] 괄호 회전하기 ](https://school.programmers.co.kr/learn/courses/30/lessons/76502)|Programmers|Lv2|✅|스택|
 
 ### 언젠간 풀것들
 
