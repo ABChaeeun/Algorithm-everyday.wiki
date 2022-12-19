@@ -123,6 +123,13 @@
 |2022.12.17.토|[[12973] 짝지어 제거하기 ](https://school.programmers.co.kr/learn/courses/30/lessons/12973)|Programmers|Lv2|✅|스택|
 |2022.12.18.일|[[76502] 괄호 회전하기 ](https://school.programmers.co.kr/learn/courses/30/lessons/76502)|Programmers|Lv2|✅|스택|
 
+### 📆 2022.12. `week3`
+
+|날짜|문제|출처|난이도|확인|비고|
+|--|--|--|--|--|--|
+|2022.12.18.일|[[12912] 두 정수 사이의 합 ](https://school.programmers.co.kr/learn/courses/30/lessons/12912)|Programmers|Lv1|✅||
+
+
 ### 언젠간 풀것들
 
 |날짜|문제|출처|난이도|확인|비고|
