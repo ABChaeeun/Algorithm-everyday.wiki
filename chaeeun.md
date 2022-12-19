@@ -127,7 +127,7 @@
 
 |날짜|문제|출처|난이도|확인|비고|
 |--|--|--|--|--|--|
-|2022.12.18.일|[[12912] 두 정수 사이의 합 ](https://school.programmers.co.kr/learn/courses/30/lessons/12912)|Programmers|Lv1|✅||
+|2022.12.19.월|[[12912] 두 정수 사이의 합 ](https://school.programmers.co.kr/learn/courses/30/lessons/12912)|Programmers|Lv1|✅||
 
 
 ### 언젠간 풀것들
