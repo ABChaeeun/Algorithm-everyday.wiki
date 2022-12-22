@@ -129,11 +129,11 @@
 |--|--|--|--|--|--|
 |2022.12.19.월|[[12912] 두 정수 사이의 합 ](https://school.programmers.co.kr/learn/courses/30/lessons/12912)|Programmers|Lv1|✅||
 |2022.12.20.화|[[87389] 나머지가 1이 되는 수 찾기 ](https://school.programmers.co.kr/learn/courses/30/lessons/87389)|Programmers|Lv1|✅||
-
+|2022.12.21.수|[[1260] DFS와 BFS ](https://www.acmicpc.net/problem/1260)|BOJ|Silver2|✅|`그래프` `DFS` `BFS`|
+|2022.12.22.목|[[2606] 바이러스 ](https://www.acmicpc.net/problem/2606)|BOJ|Silver3|✅|`그래프` `BFS`|
 
 ### 언젠간 풀것들
 
 |날짜|문제|출처|난이도|확인|비고|
 |--|--|--|--|--|--|
 |2022.12.|[[14888] 연산자 끼워넣기 ](https://www.acmicpc.net/problem/14888)|BOJ|Silver1||`브루트포스`|
-|2022.12.|[[1260] DFS와 BFS ](https://www.acmicpc.net/problem/1260)|BOJ|Silver2||`DFS` `BFS`|
