@@ -131,6 +131,7 @@
 |2022.12.20.화|[[87389] 나머지가 1이 되는 수 찾기 ](https://school.programmers.co.kr/learn/courses/30/lessons/87389)|Programmers|Lv1|✅||
 |2022.12.21.수|[[1260] DFS와 BFS ](https://www.acmicpc.net/problem/1260)|BOJ|Silver2|✅|`그래프` `DFS` `BFS`|
 |2022.12.22.목|[[2606] 바이러스 ](https://www.acmicpc.net/problem/2606)|BOJ|Silver3|✅|`그래프` `BFS`|
+|2022.12.23.금|[[16173] 점프왕 쩰리 ](https://www.acmicpc.net/problem/16173)|BOJ|Silver4|✅|`그래프` `BFS`|
 
 ### 언젠간 풀것들
 
