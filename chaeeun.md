@@ -132,6 +132,7 @@
 |2022.12.21.수|[[1260] DFS와 BFS ](https://www.acmicpc.net/problem/1260)|BOJ|Silver2|✅|`그래프` `DFS` `BFS`|
 |2022.12.22.목|[[2606] 바이러스 ](https://www.acmicpc.net/problem/2606)|BOJ|Silver3|✅|`그래프` `BFS`|
 |2022.12.23.금|[[16173] 점프왕 쩰리 ](https://www.acmicpc.net/problem/16173)|BOJ|Silver4|✅|`그래프` `BFS`|
+|2022.12.24.토|[[11724] 연결 요소의 개수 ](https://www.acmicpc.net/problem/11724)|BOJ|Silver2|✅|`그래프` `BFS`|
 
 ### 언젠간 풀것들
 
