@@ -133,6 +133,7 @@
 |2022.12.22.목|[[2606] 바이러스 ](https://www.acmicpc.net/problem/2606)|BOJ|Silver3|✅|`그래프` `BFS`|
 |2022.12.23.금|[[16173] 점프왕 쩰리 ](https://www.acmicpc.net/problem/16173)|BOJ|Silver4|✅|`그래프` `BFS`|
 |2022.12.24.토|[[11724] 연결 요소의 개수 ](https://www.acmicpc.net/problem/11724)|BOJ|Silver2|✅|`그래프` `BFS`|
+|2022.12.25.일|[[12948] 핸드폰 번호 가리기 ](https://school.programmers.co.kr/learn/courses/30/lessons/12948?language=python3)|Programmers|Lv1|✅||
 
 ### 언젠간 풀것들
 
