@@ -139,4 +139,5 @@
 
 |날짜|문제|출처|난이도|확인|비고|
 |--|--|--|--|--|--|
+|2022.12.26.월|[[1012] 유기농 배추 ](https://www.acmicpc.net/problem/1012)|BOJ|Silver2|✅|`그래프` `BFS`|
 |2022.12.|[[14888] 연산자 끼워넣기 ](https://www.acmicpc.net/problem/14888)|BOJ|Silver1||`브루트포스`|
