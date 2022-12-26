@@ -135,9 +135,14 @@
 |2022.12.24.토|[[11724] 연결 요소의 개수 ](https://www.acmicpc.net/problem/11724)|BOJ|Silver2|✅|`그래프` `BFS`|
 |2022.12.25.일|[[12948] 핸드폰 번호 가리기 ](https://school.programmers.co.kr/learn/courses/30/lessons/12948?language=python3)|Programmers|Lv1|✅||
 
-### 언젠간 풀것들
+### 📆 2022.12. `week4`
 
 |날짜|문제|출처|난이도|확인|비고|
 |--|--|--|--|--|--|
 |2022.12.26.월|[[1012] 유기농 배추 ](https://www.acmicpc.net/problem/1012)|BOJ|Silver2|✅|`그래프` `BFS`|
+
+
+### 언젠간 풀것들
+|날짜|문제|출처|난이도|확인|비고|
+|--|--|--|--|--|--|
 |2022.12.|[[14888] 연산자 끼워넣기 ](https://www.acmicpc.net/problem/14888)|BOJ|Silver1||`브루트포스`|
