@@ -144,6 +144,7 @@
 |2022.12.28.수|[[12933] 정수 내림차순으로 배치하기 ](https://school.programmers.co.kr/learn/courses/30/lessons/12933?language=python3)|Programmers|Lv1|✅||
 |2022.12.29.목|[[12935] 제일 작은 수 제거하기 ](https://school.programmers.co.kr/learn/courses/30/lessons/12935)|Programmers|Lv1|✅||
 |2022.12.30.금|[[12943] 콜라츠 추측 ](https://school.programmers.co.kr/learn/courses/30/lessons/12943?language=python3)|Programmers|Lv1|✅||
+|2022.12.31.토|[[12919] 서울에서 김서방 찾기 ](https://school.programmers.co.kr/learn/courses/30/lessons/12919)|Programmers|Lv1|✅||
 
 ### 언젠간 풀것들
 |날짜|문제|출처|난이도|확인|비고|
