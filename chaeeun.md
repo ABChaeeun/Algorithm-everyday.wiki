@@ -151,8 +151,8 @@
 
 |날짜|문제|출처|난이도|확인|비고|
 |--|--|--|--|--|--|
-|2023.01.02.화|[[12903] 가운데 글자 가져오기 ](https://school.programmers.co.kr/learn/courses/30/lessons/12903)|Programmers|Lv1|✅||
-
+|2023.01.02.월|[[12903] 가운데 글자 가져오기 ](https://school.programmers.co.kr/learn/courses/30/lessons/12903)|Programmers|Lv1|✅||
+|2023.01.03.화|[[2667] 단지번호붙이기 ](https://www.acmicpc.net/problem/2667)|BOJ|Silver1|✅|`그래프` `BFS`|
 
 ### 언젠간 풀것들
 |날짜|문제|출처|난이도|확인|비고|
