@@ -147,7 +147,7 @@
 |2022.12.31.토|[[12919] 서울에서 김서방 찾기 ](https://school.programmers.co.kr/learn/courses/30/lessons/12919)|Programmers|Lv1|✅||
 |2023.01.01.일|[[12924] 숫자의 표현 ](https://school.programmers.co.kr/learn/courses/30/lessons/12924?language=python3#)|Programmers|Lv2|✅||
 
-### 📆 2022.12. `week4`
+### 📆 2023.01. `week1`
 
 |날짜|문제|출처|난이도|확인|비고|
 |--|--|--|--|--|--|
