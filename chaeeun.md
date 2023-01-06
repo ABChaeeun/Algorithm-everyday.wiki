@@ -154,10 +154,9 @@
 |2023.01.02.월|[[12903] 가운데 글자 가져오기 ](https://school.programmers.co.kr/learn/courses/30/lessons/12903)|Programmers|Lv1|✅||
 |2023.01.03.화|[[2667] 단지번호붙이기 ](https://www.acmicpc.net/problem/2667)|BOJ|Silver1|✅|`그래프` `BFS`|
 |2023.01.04.수|[[4963] 섬의 개수 ](https://www.acmicpc.net/problem/4963)|BOJ|Silver1|✅|`그래프` `BFS`|
-|2023.01.04.수|[[1427] 소트인사이드 ](https://www.acmicpc.net/problem/1427)|BOJ|Silver5|✅|`정렬` `문자열`|
-|2023.01.04.수|[[2751] 수 정렬하기 2 ](https://www.acmicpc.net/problem/1427)|BOJ|Silver5|✅|`정렬`|
-
-
+|2023.01.05.목|[[1427] 소트인사이드 ](https://www.acmicpc.net/problem/1427)|BOJ|Silver5|✅|`정렬` `문자열`|
+|2023.01.06.금|[[2751] 수 정렬하기 2 ](https://www.acmicpc.net/problem/1427)|BOJ|Silver5|✅|`정렬`|
+|2023.01.07.토|[[11931] 수 정렬하기 4 ](https://www.acmicpc.net/problem/11931)|BOJ|Silver5|✅|`정렬`|
 
 
 ### 언젠간 풀것들
