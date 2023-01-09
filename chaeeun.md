@@ -157,6 +157,13 @@
 |2023.01.05.목|[[1427] 소트인사이드 ](https://www.acmicpc.net/problem/1427)|BOJ|Silver5|✅|`정렬` `문자열`|
 |2023.01.06.금|[[2751] 수 정렬하기 2 ](https://www.acmicpc.net/problem/1427)|BOJ|Silver5|✅|`정렬`|
 |2023.01.07.토|[[11931] 수 정렬하기 4 ](https://www.acmicpc.net/problem/11931)|BOJ|Silver5|✅|`정렬`|
+|2023.01.08.일|[[12903] 나누어 떨어지는 숫자 배열 ](https://school.programmers.co.kr/learn/courses/30/lessons/12910)|Programmers|Lv1|✅||
+
+### 📆 2023.01. `week2`
+
+|날짜|문제|출처|난이도|확인|비고|
+|--|--|--|--|--|--|
+|2023.01.09.월|[[86051] 없는 숫자 더하기 ](https://school.programmers.co.kr/learn/courses/30/lessons/86051)|Programmers|Lv1|✅||
 
 
 ### 언젠간 풀것들
