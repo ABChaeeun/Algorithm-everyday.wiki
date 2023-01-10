@@ -164,6 +164,7 @@
 |날짜|문제|출처|난이도|확인|비고|
 |--|--|--|--|--|--|
 |2023.01.09.월|[[86051] 없는 숫자 더하기 ](https://school.programmers.co.kr/learn/courses/30/lessons/86051)|Programmers|Lv1|✅||
+|2023.01.10.화|[[9012] 괄호 ](https://www.acmicpc.net/problem/9012)|BOJ|Silver4|✅|`스택`|
 
 
 ### 언젠간 풀것들
