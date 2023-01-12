@@ -166,6 +166,7 @@
 |2023.01.09.월|[[86051] 없는 숫자 더하기 ](https://school.programmers.co.kr/learn/courses/30/lessons/86051)|Programmers|Lv1|✅||
 |2023.01.10.화|[[9012] 괄호 ](https://www.acmicpc.net/problem/9012)|BOJ|Silver4|✅|`스택`|
 |2023.01.11.수|[[1987] 알파벳 ](https://www.acmicpc.net/problem/1987)|BOJ|Silver1|✅|`그래프` DFS`|
+|2023.01.12.목|[[17608] 막대기 ](https://www.acmicpc.net/problem/17608)|BOJ|Bronze2|✅|`스택`|
 
 
 ### 언젠간 풀것들
