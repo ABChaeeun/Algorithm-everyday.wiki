@@ -64,7 +64,7 @@
 - [JadenCase 문자열 만들기](https://github.com/ABChaeeun/Algorithm-everyday/pull/305)
 - [최솟값 만들기](https://github.com/ABChaeeun/Algorithm-everyday/pull/306)
 - [올바른 괄호](https://github.com/ABChaeeun/Algorithm-everyday/pull/296)
-- 이진 변환 반복하기
+- [이진 변환 반복하기](https://github.com/ABChaeeun/Algorithm-everyday/pull/308)
 - 피보나치 수
 - 다음 큰 숫자
 - 짝지어 제거하기
