@@ -66,7 +66,7 @@
 - [올바른 괄호](https://github.com/ABChaeeun/Algorithm-everyday/pull/296)
 - [이진 변환 반복하기](https://github.com/ABChaeeun/Algorithm-everyday/pull/308)
 - [피보나치 수](https://github.com/ABChaeeun/Algorithm-everyday/pull/310)
-- 다음 큰 숫자
+- [다음 큰 숫자](https://github.com/ABChaeeun/Algorithm-everyday/pull/311)
 - 짝지어 제거하기
 - 영어 끝말잇기
 - [카펫](https://github.com/ABChaeeun/Algorithm-everyday/pull/301)
