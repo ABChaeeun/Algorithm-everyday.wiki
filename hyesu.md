@@ -67,7 +67,7 @@
 - [이진 변환 반복하기](https://github.com/ABChaeeun/Algorithm-everyday/pull/308)
 - [피보나치 수](https://github.com/ABChaeeun/Algorithm-everyday/pull/310)
 - [다음 큰 숫자](https://github.com/ABChaeeun/Algorithm-everyday/pull/311)
-- 짝지어 제거하기
+- [짝지어 제거하기](https://github.com/ABChaeeun/Algorithm-everyday/pull/318)
 - 영어 끝말잇기
 - [카펫](https://github.com/ABChaeeun/Algorithm-everyday/pull/301)
 - 예상 대진표
